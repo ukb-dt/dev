@@ -7,6 +7,6 @@
    - Select "Onboarding" from the App-Grid
       - It will prompt you to choose an OS (Windows or Mac)
       - And you'll need a password (different from the one above) 
-- The goal is to create a “developer” environment on your machine. Well later be copying and pasting code (mostly Python language) from ChatGPT or other AIs to build simulations for grant submission and for decision-support
+- The goal is to create a “developer” environment on your machine. We'll later be copying and pasting code (mostly Python language) from ChatGPT or other AIs to build simulations for grant submission and for decision-support
 - If you run into trouble, don’t hesitate to shoot me a WhatsApp for quick trouble shooting or even a call
 - Please take your time
