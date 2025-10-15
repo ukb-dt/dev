@@ -1,0 +1,6 @@
+- Click [here](https://ukubona-llc.github.io/) 
+- Select Digital Twin from the App-Grid on top-right corner
+- Now scroll down to “Household” and click on it. Wait for the app to upload (takes about 50s), then click on “onboarding” right under the subheading (top left)
+- The goal is to create a “developer” environment on your machine. Well later be copying and pasting code (mostly Python language) from ChatGPT or other AIs to build simulations for grant submission and for decision-support
+- If you run into trouble, don’t hesitate to shoot me a WhatsApp for quick trouble shooting or even a call
+- Please take your time
